@@ -1,0 +1,17 @@
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+terraform/crash.log
+terraform/crash.*.log
+
+# Credentials and local configuration
+.env
+*.pem
+*.key
+kubeconfig
+
+# Terraform generated files and backups
+*.tfplan
+*.save
